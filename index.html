@@ -1,0 +1,80 @@
+<style>body { background-color: #f4f8f4; color:rgb(0, 6, 8);
+text-align: center; font-family: sans-serif ;</style>
+<style> table { margin:  20px auto; border-collapse: collapse; background-color: #06f506; th, td { border: 1px solid #7fa982; padding: 12px 20px;
+  button { background-color: #06f506;color: aliceblue;border: none;padding: 12px 25px; font-size: 16px;font-weight:bold ;border-radius: 25x;cursor: pointer; </style>
+<style>
+  table {
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: #e2ede2;
+  }
+
+  th, td {
+    border: 1px solid #7fa982;
+    padding: 12px 20px;
+  }
+
+  button {
+    background-color: #25d366;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+img {
+  max-width: 90%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+</style>
+    <hl>ملعب شباب الساوي 🔥</hl>
+<p>اهلا في موقعنا الخاص بتنسيق حجزات المبارايات سجل اسمك الان  لحجز مكانك في المتشات القادمه </p>
+<h3>تفاصيل المباراه القادمة</h3>
+<table border="1">
+<tr>
+<th>اليوم </th>
+<th> المعاد</th>
+<th>الملعب</th>
+<th>الاشتراك</th>
+</tr>
+<tr>
+<td>الجمعه الجايه </td>
+<td>الساعة 8 مساءً</td>
+<td>ملعب حلمي </td>
+<td>السعر 100جنيه وقابلة لزياده</td>
+</tr>
+</table>
+<div style="margin: 20px;">
+  <label for="hours">اكتب عدد الساعات اللي حابب تحجزها: </label>
+  <input type="number" id="hours" min="1" placeholder="مثلاً: 2" style="padding: 8px; border-radius: 5px; border: 1px solid #7fa982; width: 80px;">
+  
+  <p style="margin-top: 10px; font-weight: bold;">
+    التكلفة الإجمالية: <span id="totalPrice">0</span> جنيه
+  </p>
+</div>
+<a href="https://wa.me/201101616763"target="_blank">
+<button> سجل اسمك في الماتش القادم عن طريق الواتساب اضغط هنا</button>
+</a>
+<br><br>
+<img src=https://reyiada.com/wp-content/uploads/2026/03/%D9%85%D9%84%D8%B9%D8%A8-%D9%83%D8%B1%D8%A9-1.jpg
+width="800" alt="ملعب كرة قدم">
+<script>
+  const hoursInput = document.getElementById('hours');
+  const totalPriceSpan = document.getElementById('totalPrice');
+  const pricePerHour = 100;
+
+  hoursInput.addEventListener('input', function() {
+    const hours = hoursInput.value;
+    const total = hours * pricePerHour;
+    totalPriceSpan.textContent = total;
+  });
+</script>
+
+
+
+
